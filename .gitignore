@@ -1,0 +1,12 @@
+images/
+labels_no_taillight/
+yolov5_dataset/
+output/
+yolov5/env/
+yolov5/runs/
+yolov5/__pycache__/
+yolov5/**/*.pyc
+**/__pycache__/
+*.pyc
+*.cache
+.vscode/
